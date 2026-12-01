@@ -253,7 +253,7 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
 .sugar-status[data-kind="won"] { color: #c3e88d; }
 .sugar-status[data-kind="lost"] { color: #f78c6c; }
 
-/* Instructions card, open when the app starts. */
+/* Instructions card, opened from How to play. */
 .how-backdrop {
   position: fixed;
   inset: 0;
