@@ -253,3 +253,57 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
 .sugar-status[data-kind="won"] { color: #c3e88d; }
 .sugar-status[data-kind="lost"] { color: #f78c6c; }
 
+/* Instructions card, open when the app starts. */
+.how-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(8, 8, 20, 0.78);
+}
+.how-card {
+  width: min(460px, 100%);
+  background: #16162c;
+  color: #e8d8b0;
+  border: 1px solid #4a4a8a;
+  border-radius: 14px;
+  padding: 28px 28px 22px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+.how-kicker {
+  font-family: monospace;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8a8aca;
+  margin-bottom: 8px;
+}
+.how-title {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #f3e6c8;
+  margin-bottom: 10px;
+}
+.how-objective {
+  font-size: 16px;
+  line-height: 1.45;
+  color: #f0e0bc;
+  margin-bottom: 14px;
+}
+.how-list {
+  margin: 0 0 22px 18px;
+  padding: 0;
+  color: #cbb892;
+  line-height: 1.5;
+}
+.how-list li { margin: 6px 0; }
+.how-start {
+  font-size: 15px;
+  padding: 8px 18px;
+}
+
